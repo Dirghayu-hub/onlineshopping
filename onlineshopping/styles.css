@@ -1,0 +1,37 @@
+.root{min-height:100vh;background:#f6f7fb}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0;padding:0;color:#1f2937;background:#f6f7fb}
+header{background:linear-gradient(90deg,#4f46e5,#06b6d4);color:#fff;padding:18px 28px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 8px rgba(15,23,42,0.08)}
+header h1{margin:0;font-size:20px;letter-spacing:0.2px}
+.cart-link{color:rgba(255,255,255,0.95);text-decoration:none;font-weight:600}
+.container{max-width:1100px;margin:28px auto;padding:0 16px}
+.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+.product{background:#fff;border-radius:10px;padding:14px;border:1px solid rgba(15,23,42,0.06);box-shadow:0 6px 18px rgba(15,23,42,0.03);display:flex;flex-direction:column;align-items:stretch}
+.product img{width:100%;height:160px;object-fit:cover;border-radius:6px}
+.product h3{margin:12px 0 6px;font-size:16px;color:#0f172a}
+.product p{flex:1;margin:0 0 10px;color:#475569;font-size:13px}
+.price{font-weight:700;color:#0f172a;margin-bottom:10px}
+.product form{display:flex;gap:8px;align-items:center}
+.product input[type="number"]{width:70px;padding:6px;border-radius:6px;border:1px solid #e6eef6}
+.btn{background:#4f46e5;color:#fff;padding:8px 12px;border-radius:8px;border:none;cursor:pointer;font-weight:600}
+.btn.secondary{background:#06b6d4}
+
+.cart-table{width:100%;border-collapse:collapse;background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 6px 18px rgba(15,23,42,0.03)}
+.cart-table th,.cart-table td{padding:12px;text-align:left;border-bottom:1px solid #eef2f7}
+.cart-table th{background:#fafafa;font-weight:700;color:#334155}
+
+.cart-actions{display:flex;gap:12px;align-items:center;margin-top:12px}
+.checkout{background:#10b981;color:#fff;padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:700}
+
+main h2{margin-top:0}
+
+form label{display:block;margin:8px 0;font-size:14px;color:#334155}
+input[type="text"], input[type="email"], input[type="password"], textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef6;background:#fff}
+
+@media (max-width:600px){
+	header{padding:12px}
+	.product img{height:140px}
+}
+
+/* Small helpers */
+.muted{color:#64748b;font-size:13px}
+.center{text-align:center}
